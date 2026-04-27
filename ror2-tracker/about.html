@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoR2 Run Tracker — О проекте</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__inner">
+      <div class="header__logo">
+        <span>RoR2</span> Run Tracker
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">Мои забеги</a>
+        <a href="form.html"  class="nav__link">Добавить</a>
+        <a href="stats.html" class="nav__link">Статистика</a>
+        <a href="about.html" class="nav__link active">О проекте</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <div class="page-header">
+      <h1 class="page-header__title"> О проекте</h1>
+      <p class="page-header__subtitle">Информация о приложении и авторе</p>
+    </div>
+
+    <div class="about-section">
+      <h2>Что такое RoR2 Run Tracker?</h2>
+      <p>
+        <strong style="color: var(--text-primary)">RoR2 Run Tracker</strong> -это веб приложение
+        для отслеживания ваших забегов в игре <em>Risk of Rain 2</em>.
+        Записывайте выжившего, сложность, последнюю стадию и итог - победа или поражение.
+        Данные сохраняются прямо в браузере, между сессиями ничего не теряется.
+      </p>
+    </div>
+
+    <div class="about-section">
+      <h2>Об авторе</h2>
+      <div class="author-card">
+        <div class="author-avatar">👾</div>
+        <div class="author-info">
+          <strong>Анаятов Артём Рустамович</strong>
+          <p>Студент · Группа 11 ТИС · 2 курс</p>
+          <p>
+             <a href="foxy71782@gmail.com">foxy71782@gmail.com</a> &nbsp;|&nbsp;
+             <a href="https://github.com" target="_blank" rel="noopener">https://github.com/sisisya/ror2-tracker</a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-section">
+      <h2>Инструкция по использованию</h2>
+
+      <div class="instruction-step">
+        <div class="instruction-step__num">1</div>
+        <div class="instruction-step__text">
+          <strong style="color: var(--text-primary)">Добавить забег</strong> -нажмите кнопку
+          «Добавить» в меню или «Новый забег» на главной. Заполните форму:
+          выберите выжившего, сложность, последнюю стадию и дату.
+          Отметьте чекбокс «Победа», если забег завершён успешно.
+        </div>
+      </div>
+
+      <div class="instruction-step">
+        <div class="instruction-step__num">2</div>
+        <div class="instruction-step__text">
+          <strong style="color: var(--text-primary)">Просмотр и фильтрация</strong> - на главной
+          странице отображаются все ваши забеги в виде карточек. Используйте фильтры
+          «Победы» и «Поражения» для удобного поиска нужных записей.
+        </div>
+      </div>
+
+      <div class="instruction-step">
+        <div class="instruction-step__num">3</div>
+        <div class="instruction-step__text">
+          <strong style="color: var(--text-primary)">Изменить статус</strong> - нажмите на чекбокс
+          в карточке забега, чтобы переключить итог между победой 🏆 и поражением 💀
+          без удаления записи.
+        </div>
+      </div>
+
+      <div class="instruction-step">
+        <div class="instruction-step__num">4</div>
+        <div class="instruction-step__text">
+          <strong style="color: var(--text-primary)">Удалить забег</strong> -нажмите кнопку
+          «🗑 Удалить» на карточке. Появится окно подтверждения.
+          После подтверждения запись удаляется безвозвратно.
+        </div>
+      </div>
+
+      <div class="instruction-step">
+        <div class="instruction-step__num">5</div>
+        <div class="instruction-step__text">
+          <strong style="color: var(--text-primary)">Статистика</strong> - перейдите на страницу
+          «Статистика», чтобы увидеть winrate, сводку по выжившим и сложностям,
+          а также последние пять забегов.
+        </div>
+      </div>
+    </div>
+
+    <div class="about-section">
+      <h2>Технологии</h2>
+      <ul>
+        <li>HTML5 - семантическая разметка</li>
+        <li>CSS3 - адаптивная верстка (Flexbox + Grid, CSS-переменные)</li>
+        <li>JavaScript ES6+ - модульный чистый JS без фреймворков</li>
+        <li>LocalStorage - хранение данных между сессиями</li>
+        <li>Google Fonts - шрифты Rajdhani и Inter</li>
+      </ul>
+    </div>
+
+  </main>
+
+</body>
+</html>

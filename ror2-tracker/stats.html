@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoR2 Run Tracker — Статистика</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__inner">
+      <div class="header__logo">
+         <span>RoR2</span> Run Tracker
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">Мои забеги</a>
+        <a href="form.html"  class="nav__link">Добавить</a>
+        <a href="stats.html" class="nav__link active">Статистика</a>
+        <a href="about.html" class="nav__link">О проекте</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main" id="stats-main">
+
+    <div class="page-header">
+      <h1 class="page-header__title"> Статистика</h1>
+      <p class="page-header__subtitle">Ваши результаты и достижения</p>
+    </div>
+
+    
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-card__value" id="stat-total">—</div>
+        <div class="stat-card__label">Всего забегов</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card__value" id="stat-wins" style="color: var(--diff-drizzle)">—</div>
+        <div class="stat-card__label">Побед</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card__value" id="stat-losses" style="color: var(--diff-eclipse)">—</div>
+        <div class="stat-card__label">Поражений</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card__value" id="stat-rate" style="color: var(--accent-purple)">—</div>
+        <div class="stat-card__label">Winrate</div>
+      </div>
+    </div>
+
+    <div class="stats-section">
+      <div class="section-title">⚔️ По выжившим</div>
+      <div id="survivor-stats"></div>
+    </div>
+
+   
+    <div class="stats-section">
+      <div class="section-title">☁️ По сложности</div>
+      <div id="difficulty-stats"></div>
+    </div>
+
+    <div class="stats-section">
+      <div class="section-title">🕒 Последние 5 забегов</div>
+      <div id="recent-runs"></div>
+    </div>
+
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/stats.js"></script>
+</body>
+</html>

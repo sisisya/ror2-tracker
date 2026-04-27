@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoR2 Run Tracker — Мои забеги</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+
+  <header class="header">
+    <div class="header__inner">
+      <div class="header__logo">
+         <span>RoR2</span> Run Tracker
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="nav__link active">Мои забеги</a>
+        <a href="form.html"  class="nav__link">Добавить</a>
+        <a href="stats.html" class="nav__link">Статистика</a>
+        <a href="about.html" class="nav__link">О проекте</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <div class="page-header">
+      <h1 class="page-header__title">Мои забеги</h1>
+      <p class="page-header__subtitle">Отслеживайте каждый запуск Risk of Rain 2</p>
+    </div>
+
+    <div class="counters">
+      <div class="counter">
+        <div class="counter__value" id="counter-total">0</div>
+        <div class="counter__label">Всего</div>
+      </div>
+      <div class="counter">
+        <div class="counter__value" id="counter-wins" style="color: var(--diff-drizzle)">0</div>
+        <div class="counter__label">Побед</div>
+      </div>
+      <div class="counter">
+        <div class="counter__value" id="counter-losses" style="color: var(--diff-eclipse)">0</div>
+        <div class="counter__label">Поражений</div>
+      </div>
+    </div>
+
+    <div class="actions-bar">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Все</button>
+        <button class="filter-btn" data-filter="wins">🏆 Победы</button>
+        <button class="filter-btn" data-filter="losses">💀 Поражения</button>
+      </div>
+      <a href="form.html" class="btn btn--primary">Новый забег</a>
+    </div>
+
+    <div class="runs-grid" id="runs-container">
+    </div>
+
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

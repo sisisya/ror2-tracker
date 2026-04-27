@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoR2 Run Tracker — Новый забег</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__inner">
+      <div class="header__logo">
+         <span>RoR2</span> Run Tracker
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">Мои забеги</a>
+        <a href="form.html"  class="nav__link active">Добавить</a>
+        <a href="stats.html" class="nav__link">Статистика</a>
+        <a href="about.html" class="nav__link">О проекте</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <div class="page-header">
+      <h1 class="page-header__title"> Новый забег</h1>
+      <p class="page-header__subtitle">Запишите информацию о своём забеге</p>
+    </div>
+
+    <div class="form-container">
+      <form class="form" id="run-form" novalidate>
+
+        <div class="form__group">
+          <label class="form__label" for="survivor">
+            Выживший <span class="required">*</span>
+          </label>
+          <select class="form__select" id="survivor">
+            <option value="">— Выберите выжившего —</option>
+          </select>
+        </div>
+
+        <div class="form__group">
+          <label class="form__label" for="difficulty">
+            Сложность <span class="required">*</span>
+          </label>
+          <select class="form__select" id="difficulty">
+            <option value="">— Выберите сложность —</option>
+          </select>
+        </div>
+
+        <div class="form__group">
+          <label class="form__label" for="stage">
+            Последняя стадия <span class="required">*</span>
+          </label>
+          <select class="form__select" id="stage">
+            <option value="">— Выберите стадию —</option>
+          </select>
+        </div>
+
+        <div class="form__group">
+          <label class="form__label" for="date">
+            Дата забега <span class="required">*</span>
+          </label>
+          <input class="form__input" type="date" id="date" />
+        </div>
+
+        <div class="form__group">
+          <label class="form__label" for="notes">Заметки (необязательно)</label>
+          <textarea
+            class="form__textarea"
+            id="notes"
+            placeholder="Комбо предметов, необычные ситуации, советы..."
+          ></textarea>
+        </div>
+
+        <div class="form__group">
+          <label class="form__checkbox-group">
+            <input type="checkbox" id="completed" />
+            <span>🏆 Забег завершён победой (Obliterate / победа над боссом)</span>
+          </label>
+        </div>
+
+        <div class="form__actions">
+          <button type="submit" class="btn btn--primary">Сохранить забег</button>
+          <button type="button" class="btn btn--secondary" id="cancel-btn">✕ Отмена</button>
+        </div>
+
+      </form>
+    </div>
+
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>
